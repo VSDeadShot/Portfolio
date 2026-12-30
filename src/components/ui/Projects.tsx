@@ -27,6 +27,14 @@ const projects = [
     demo: "https://github.com/VSDeadShot/Bixby-PC-Navigator",
   },
   {
+    title: "After-Build Quiz",
+    status: "In Progress",
+    description: "A Claude Code plugin that asks three questions about each non-trivial commit: why it was done, the CS concept behind it, and an explain-it-back. Questions are grounded in the actual diff, and answers are graded by a separate model call that never sees the chat.",
+    tags: ["TypeScript", "Claude Code", "Plugin"],
+    github: "https://github.com/VSDeadShot/after-build-quiz",
+    demo: "https://github.com/VSDeadShot/after-build-quiz",
+  },
+  {
     title: "FluxBudget",
     description: "A beautifully designed personal finance tracker built with Electron and React. Features full dashboard analytics, a bucketing budget system, and offline-first local storage.",
     tags: ["React 18", "Electron", "Tailwind CSS", "Recharts"],
@@ -57,7 +65,7 @@ const projects = [
   {
     title: "DSA Problem Tracker",
     description: "A full-stack spaced repetition app built to help students retain Data Structures and Algorithms problems via an integrated SM-2 algorithm.",
-    tags: ["Next.js 15", "TypeScript", "PostgreSQL", "Supabase"],
+    tags: ["Next.js 16", "TypeScript", "PostgreSQL", "Supabase"],
     github: "https://github.com/VSDeadShot/DSA-Tracker",
     demo: "https://trackingdsa.vercel.app",
   },
@@ -95,6 +103,13 @@ const projects = [
     tags: ["Java", "Spring Boot", "Android", "PostgreSQL", "Gemini API"],
     github: "https://github.com/VSDeadShot/interview-flashcards",
     demo: "https://github.com/VSDeadShot/interview-flashcards",
+  },
+  {
+    title: "Ask Vedansh",
+    description: "An interactive portfolio where you pick a question, or type your own, and get a real story from one of my projects. Fully static: a keyword matcher picks the story, with no backend, database or API keys.",
+    tags: ["Next.js 16", "TypeScript", "Tailwind CSS"],
+    github: "https://github.com/VSDeadShot/ask-vedansh",
+    demo: "https://ask-vedansh.vercel.app",
   },
 ];
 
@@ -146,8 +161,15 @@ function ProjectCard({ project, index }: { project: any, index: number }) {
       {/* Content Container */}
       <div className="relative h-full flex flex-col p-6">
         <div className="flex items-center justify-between mb-4">
-          <div className="p-3 rounded-2xl bg-primary/10 text-primary">
-            <Folder size={20} />
+          <div className="flex items-center gap-3">
+            <div className="p-3 rounded-2xl bg-primary/10 text-primary">
+              <Folder size={20} />
+            </div>
+            {project.status && (
+              <span className="px-2 py-1 text-xs font-medium rounded-xl bg-primary/20 text-purple-300 border border-primary/20">
+                {project.status}
+              </span>
+            )}
           </div>
           <div className="flex gap-3">
             <a 
