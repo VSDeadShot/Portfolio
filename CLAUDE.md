@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Project
-Personal portfolio site for Vedansh Sharma (Software Engineer / Competitive Programmer, B.Tech CS @ Manipal University Jaipur). Space-themed background with a Samsung One UI–inspired design language (squircles, frosted glassmorphism, soft diffuse shadows, tactile spring animations). Live at vedanshsharma.vercel.app, deployed on Vercel.
+Personal portfolio site for Vedansh Sharma (Software Engineer / Competitive Programmer, B.Tech CS @ Manipal University Jaipur). Space-themed background with a Samsung One UI–inspired design language (squircles, frosted glassmorphism, soft diffuse shadows, tactile spring animations). Live at vedanshsharma.dev, deployed on Vercel.
 
 ## Tech Stack
 - **Framework:** Next.js 16 (App Router), React 19, TypeScript (strict)

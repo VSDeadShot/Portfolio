@@ -3,7 +3,7 @@
 > A sleek, highly interactive personal portfolio built with Next.js. The design language is heavily inspired by Samsung's **One UI**, featuring deep soft shadows, frosted glassmorphism, precise squircle shapes, and smooth tactile animations.
 
 ## 🌐 Live Demo
-Check out the live website: **[vedanshsharma.vercel.app](https://vedanshsharma.vercel.app/)**
+Check out the live website: **[vedanshsharma.dev](https://vedanshsharma.dev/)**
 
 ## ✨ Key Features
 
