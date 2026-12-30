@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Navbar } from "@/components/ui/Navbar";
 import { Projects as ProjectsComponent } from "@/components/ui/Projects";
+import { OpenSource } from "@/components/ui/OpenSource";
 import BlurText from "@/components/ui/BlurText";
 
 export default function ProjectsPage() {
@@ -28,6 +29,10 @@ export default function ProjectsPage() {
         {/* Reusing the Projects grid, but ensuring it fits the page structure */}
         <div className="mt-8">
            <ProjectsComponent /> 
+        </div>
+
+        <div className="mt-24">
+          <OpenSource />
         </div>
       </div>
     </main>
